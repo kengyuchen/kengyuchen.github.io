@@ -4,6 +4,7 @@ date: 2026-07-06T02:30:00+02:00
 updated: 2026-07-06T02:30:00+02:00
 categories: "Review"
 tags: "Book"
+summary: "四月，我第一次造訪洛桑Books Books Books書店時隨手買下的這本小說，意外成了我近期的最愛。它讓我想起第一次看《The Great Gatsby》的感動 — 所謂的理想，在這殘酷的現實世界裡具有什麼價值。"
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder.
@@ -11,8 +12,11 @@ tags: "Book"
 image:
   caption: "hotel_du_lac.jpeg"
   focal_point: "Center"
-  preview_only: false
+  preview_only: true
+
 ---
+
+<img src="featured.jpeg" alt="..." style="width: 50%; display: block; margin: 0 auto;">
 
 > 作者：Anita Brookner
 

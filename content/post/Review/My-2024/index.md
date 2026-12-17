@@ -127,5 +127,5 @@ Flighty Passport顯示今年飛了42000 km。
 發現現在的老師的老師的老師的……老師是Euler。
 
 
+<img src="step.jpg" alt="Step" width="300">
 
-![Step](post/My-2024/step.jpg)

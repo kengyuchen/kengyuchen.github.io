@@ -4,6 +4,7 @@ date: 2026-08-02T22:30:00+02:00
 updated: 2026-08-02T22:30:00+02:00
 categories: "Review"
 tags: "Book"
+summary: "在倫敦旅行的空檔讀完這部經典，心中的悸動久久無法平復。"
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder.
@@ -11,8 +12,10 @@ tags: "Book"
 image:
   caption: "The_Stranger.jpeg"
   focal_point: "Center"
-  preview_only: false
+  preview_only: true
 ---
+
+<img src="featured.jpeg" alt="..." style="width: 50%; display: block; margin: 0 auto;">
 
 > 作者：Albert Camus
 >

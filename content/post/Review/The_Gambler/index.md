@@ -4,6 +4,8 @@ date: 2026-10-20T00:30:00+02:00
 updated: 2026-10-20T00:30:00+02:00
 categories: "Review"
 tags: "Book"
+summary: "《賭徒》表面上談的是金錢，實際上寫的卻是人對某件事物的沉迷與貪婪。"
+
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder.
@@ -11,8 +13,11 @@ tags: "Book"
 image:
   caption: "The_Gambler.jpeg"
   focal_point: "Center"
-  preview_only: false
+  preview_only: true
 ---
+
+
+<img src="featured.jpeg" alt="..." style="width: 50%; display: block; margin: 0 auto;">
 
 > 作者：杜斯妥也夫斯基
 >

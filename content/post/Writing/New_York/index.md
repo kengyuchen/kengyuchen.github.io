@@ -10,6 +10,7 @@ date: 2026-07-01T10:00:00+02:00
 lastmod: 2026-07-01T10:00:00+02:00
 featured: true
 draft: false
+summary: "妳茫然看著鏡中的自己"
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder.
@@ -17,7 +18,7 @@ draft: false
 image:
   caption: "Time_Square.jpg"
   focal_point: "Center"
-  preview_only: false
+  preview_only: true
 
 # Projects (optional).
 #   Associate this post with one or more of your projects.
@@ -27,7 +28,9 @@ image:
 projects: []
 ---
 
+<img src="featured.jpg" alt="..." style="width: 50%; display: block; margin: 0 auto;">
 
+<br>
 
 妳茫然看著鏡中的自己
 

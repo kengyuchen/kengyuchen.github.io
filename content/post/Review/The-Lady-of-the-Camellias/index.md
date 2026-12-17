@@ -4,7 +4,13 @@ date: 2024-06-05 20:34:00
 updated: 2024-06-05 20:34:00
 categories: "Review"
 tags: "Book"
+image:
+  preview_only: true
+summary: "這是篇個人心得，也是一篇推薦文。我試著引用原文寫清楚我的想法，同時也儘量不劇透太多內容，不過無論如何都寫不出我的感動。總之，我想共情能力很強的人應該會喜歡這本書。"
+
 ---
+
+<img src="featured.jpeg" alt="..." style="width: 50%; display: block; margin: 0 auto;">
 
 > 作者：Alexandre Dumas fils
 
